@@ -98,5 +98,3 @@ hora,Unidad de tiempo
 minuto,Unidad de tiempo
 segundo,Unidad de tiempo
 fin,Final de algo
-
-
