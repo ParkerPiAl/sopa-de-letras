@@ -10,7 +10,6 @@ oro,Metal precioso amarillo
 casa,Lugar donde se habita
 luna,Satélite natural de la Tierra
 fuego,Resultado de la combustión
-río,Corriente natural de agua
 cielo,Espacio donde están las estrellas
 mesa,Mueble con superficie plana
 silla,Mueble para sentarse
@@ -98,3 +97,4 @@ hora,Unidad de tiempo
 minuto,Unidad de tiempo
 segundo,Unidad de tiempo
 fin,Final de algo
+
