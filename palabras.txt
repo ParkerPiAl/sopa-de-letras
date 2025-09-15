@@ -1,0 +1,100 @@
+luz,Forma de energía que nos permite ver
+sol,Estrella que ilumina la Tierra
+lago,Acumulación natural de agua
+flor,Parte colorida de una planta
+paz,Ausencia de guerra
+mar,Gran extensión de agua salada
+nube,Conjunto visible de gotas de agua en el aire
+vino,Bebida hecha de uvas
+oro,Metal precioso amarillo
+casa,Lugar donde se habita
+luna,Satélite natural de la Tierra
+fuego,Resultado de la combustión
+río,Corriente natural de agua
+cielo,Espacio donde están las estrellas
+mesa,Mueble con superficie plana
+silla,Mueble para sentarse
+copa,Vaso usado para vino
+lluvia,Agua que cae de las nubes
+viento,Aire en movimiento
+sal,Condimento blanco usado en comida
+pan,Alimento básico hecho de harina
+amor,Sentimiento fuerte de afecto
+perro,Animal doméstico fiel
+gato,Felino doméstico
+pez,Animal acuático con aletas
+oso,Mamífero grande y peludo
+tigre,Felino salvaje
+león,Rey de la selva
+zorro,Animal astuto
+rana,Anfibio que salta
+ave,Animal con alas
+nido,Lugar donde ponen huevos las aves
+ola,Movimiento del mar
+piel,Recubre el cuerpo
+roca,Piedra grande
+arena,Granitos pequeños en la playa
+frío,Temperatura baja
+calor,Temperatura alta
+norte,Punto cardinal
+sur,Punto cardinal
+este,Punto cardinal
+oeste,Punto cardinal
+verde,Color de la naturaleza
+rojo,Color de la sangre
+azul,Color del cielo
+rosa,Flor o color
+gris,Color intermedio entre blanco y negro
+negro,Color de la oscuridad
+blanco,Color de la nieve
+dado,Objeto usado en juegos
+juego,Actividad de diversión
+carta,Papel para escribir o jugar
+coche,Medio de transporte
+tren,Medio de transporte ferroviario
+barco,Medio de transporte marítimo
+avión,Medio de transporte aéreo
+puerto,Lugar donde atracan barcos
+puente,Estructura para cruzar
+torre,Construcción alta
+pared,Estructura vertical de una casa
+puerta,Entrada de una casa
+ventana,Abertura que deja pasar luz
+suelo,Superficie sobre la que se camina
+techo,Parte superior de una casa
+campo,Zona rural
+ciudad,Área urbana
+pueblo,Asentamiento pequeño
+plaza,Espacio público abierto
+calle,Vía urbana
+parque,Lugar con árboles en ciudad
+árbol,Planta grande con tronco
+hoja,Parte verde de un árbol
+fruta,Alimento natural dulce
+uva,Fruta usada para vino
+pera,Fruta verde o amarilla
+manzana,Fruta común roja o verde
+plátano,Fruta amarilla
+naranja,Fruta cítrica
+limón,Fruta cítrica ácida
+coco,Fruta tropical dura
+mango,Fruta tropical dulce
+fresa,Fruta roja pequeña
+melón,Fruta grande y dulce
+sandía,Fruta grande con semillas negras
+queso,Alimento lácteo
+leche,Bebida láctea
+agua,Líquido vital
+café,Bebida oscura
+té,Bebida de hojas
+salud,Estado de bienestar
+vida,Existencia
+tiempo,Duración de las cosas
+día,Periodo de 24 horas
+noche,Oscuridad diaria
+mes,Periodo de tiempo
+año,Periodo de 12 meses
+hora,Unidad de tiempo
+minuto,Unidad de tiempo
+segundo,Unidad de tiempo
+fin,Final de algo
